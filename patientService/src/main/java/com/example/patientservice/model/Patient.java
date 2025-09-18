@@ -27,9 +27,11 @@ public class Patient {
     private String address;
 
     @NotNull
+    @Column(name ="date_of_birth")
     private LocalDate dateOfBirth;
 
     @NotNull
+    @Column(name = "registration_date")
     private  LocalDate registrationDate;
 
 
