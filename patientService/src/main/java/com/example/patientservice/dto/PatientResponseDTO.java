@@ -7,6 +7,16 @@ public class PatientResponseDTO {
 
     private String address;
     private String dateOfBirth;
+    private String registrationDate;
+
+    public String getRegistrationDate() {
+        return registrationDate;
+    }
+
+    public void setRegistrationDate(String registrationDate) {
+        this.registrationDate = registrationDate;
+    }
+
 
 
     public String getDateOfBirth() {

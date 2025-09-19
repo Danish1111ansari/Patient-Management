@@ -25,14 +25,30 @@ public class Patient {
 
     @NotNull
     private String address;
+    @NotNull
+    private LocalDate date_of_birth;
+
+    public LocalDate getRegistered_date() {
+        return registered_date;
+    }
+
+    public void setRegistered_date(LocalDate registered_date) {
+        this.registered_date = registered_date;
+    }
 
     @NotNull
-    @Column(name ="date_of_birth")
-    private LocalDate dateOfBirth;
+    private  LocalDate registered_date;
 
-    @NotNull
-    @Column(name = "registration_date")
-    private  LocalDate registrationDate;
+    public LocalDate getDate_of_birth() {
+        return date_of_birth;
+    }
+
+    public void setDate_of_birth(LocalDate date_of_birth) {
+        this.date_of_birth = date_of_birth;
+    }
+
+
+
 
 
 
@@ -68,21 +84,6 @@ public class Patient {
         this.address = address;
     }
 
-    public LocalDate getDateOfBirth() {
-        return dateOfBirth;
-    }
-
-    public void setDateOfBirth(LocalDate dateOfBirth) {
-        this.dateOfBirth = dateOfBirth;
-    }
-
-    public LocalDate getRegistrationDate() {
-        return registrationDate;
-    }
-
-    public void setRegistrationDate(LocalDate registrationDate) {
-        this.registrationDate = registrationDate;
-    }
 
 
 
