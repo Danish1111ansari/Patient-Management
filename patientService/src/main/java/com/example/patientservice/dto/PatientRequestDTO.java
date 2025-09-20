@@ -1,5 +1,6 @@
 package com.example.patientservice.dto;
 
+import com.example.patientservice.dto.validators.CreatePatientValidationGroup;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
@@ -23,7 +24,7 @@ public class PatientRequestDTO {
 
 
 
-    public CharSequence getDateOfBirth() {
+    public String getDateOfBirth() {
         return dateOfBirth;
     }
 
@@ -31,7 +32,7 @@ public class PatientRequestDTO {
         this.dateOfBirth = dateOfBirth;
     }
 
-    public CharSequence getRegistrationDate() {
+    public String getRegistrationDate() {
         return registrationDate;
     }
 
@@ -62,7 +63,7 @@ public class PatientRequestDTO {
     @NotBlank(message = "date of birth is required")
     private String dateOfBirth;
 
-    @NotBlank(message = "registration dte is required")
+    @NotBlank(groups = CreatePatientValidationGroup.class, message = "registration date is required")
     private String registrationDate;
 
 
